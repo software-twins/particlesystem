@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://uoqi5qyabgsh"]
+
+[ext_resource type="Script" uid="uid://dpjjtisq65k0g" path="res://particle.gd" id="1_wyie6"]
+
+[node name="Particle" type="Node2D"]
+script = ExtResource("1_wyie6")

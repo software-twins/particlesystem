@@ -1,0 +1,31 @@
+[gd_scene load_steps=2 format=3 uid="uid://borbm4l5y10km"]
+
+[sub_resource type="GDScript" id="GDScript_vk71f"]
+script/source = "extends Polygon2D
+
+var dimension = 2
+var center = Vector2(100,100)
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	var poly = Polygon2D.new()
+	
+	var vertices = PackedVector2Array(
+		[Vector2(center.x - dimension, center.y - dimension), 
+		 Vector2(center.x - dimension, center.y + dimension), 
+		 Vector2(center.x + dimension, center.y + dimension), 
+		 Vector2(center.x + dimension, center.y - dimension)] )
+								
+	poly.set_polygon(vertices)
+	add_child(poly)
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Polygon2D" type="Polygon2D" parent="."]
+script = SubResource("GDScript_vk71f")

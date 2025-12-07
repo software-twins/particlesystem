@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://bpgfxjad5ky6g"]
+
+[ext_resource type="Script" uid="uid://cbal6x6u7loci" path="res://particlesystem.gd" id="1_2kajj"]
+[ext_resource type="PackedScene" uid="uid://uoqi5qyabgsh" path="res://particle.tscn" id="2_c01oi"]
+
+[node name="ParticleSystem" type="Node2D"]
+process_mode = 1
+physics_interpolation_mode = 2
+z_as_relative = false
+position = Vector2(-2, 1)
+script = ExtResource("1_2kajj")
+particle_scene = ExtResource("2_c01oi")
